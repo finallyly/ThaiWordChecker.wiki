@@ -15,3 +15,8 @@ macs-MacBook-Air:exe mac$ head -5 thai.test.splitEX.txt<br>
 ประวัติของชื่อ	ป#ร,ะ#ว,ั,ต,ิ#ข#อ#ง#ช,ื,่,อ	co#co,vo1#co,help20,co,help17#co#co#co#co,vo3,ton,co	Stcc[Stcc[Stcc[Stcc[Stcc[Stcc[Stcc[tcc[co[ป]]]tcc[co[ร]vo1[ะ]]]tcc[co[ว]help20[ั]co[ต]help17[ิ]]]tcc[co[ข]]]tcc[co[อ]]]tcc[co[ง]]]tcc[co[ช]vo3[ื]ton[่]co[อ]]]<br>
 พันธุ์ทิพย์พลาซ่า	พ,ั,น#ธ,ุ,์#ท,ิ#พ#ย,์#พ#ล,า#ซ,่,า	co,vo3,co#co,help14,help13#co,vo4#co#co,help13#co#co,vo1#co,ton,vo1	Stcc[Stcc[Stcc[Stcc[Stcc[Stcc[Stcc[Stcc[tcc[co[พ]vo3[ั]co[น]]]tcc[co[ธ]help14[ุ]help13[์]]]tcc[co[ท]vo4[ิ]]]tcc[co[พ]]]tcc[co[ย]help13[์]]]tcc[co[พ]]]tcc[co[ล]vo1[า]]]tcc[co[ซ]ton[่]vo1[า]]]<br>
 นอกจากนี้	น#อ#ก#จ,า#ก#น,ี,้	co#co#co#co,vo1#co#co,vo4,ton	Stcc[Stcc[Stcc[Stcc[Stcc[Stcc[tcc[co[น]]]tcc[co[อ]]]tcc[co[ก]]]tcc[co[จ]vo1[า]]]tcc[co[ก]]]tcc[co[น]vo4[ี]ton[้]]]<br>
+* thai grammar rules
+Nonterminals:5
+terminals:38
+rule:69
+vocabulary:163
